@@ -1,0 +1,14 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+# Office
+~$*
+*.tmp
+# Python / Databricks
+__pycache__/
+.ipynb_checkpoints/
+# Credenciales
+.env
+*.pem
+*.key
