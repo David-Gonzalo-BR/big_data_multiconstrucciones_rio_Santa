@@ -1,6 +1,6 @@
 # Por definir – Por completar
 
-**Integrante:** Mas Checan Segundo Manuel  
+**Integrante:** BONIFACIO ROSALES DAVID GONZALO
 **Responsabilidad:** Big Data  
 **Solución:** Big Data
 
