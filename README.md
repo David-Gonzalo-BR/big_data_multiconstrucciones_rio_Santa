@@ -143,7 +143,7 @@ El índice de evidencias está en [`05_evidencias/`](05_evidencias/README.md).
 |---|---|---|
 | ChatGPT (OpenAI) | Organización y redacción de secciones del informe; explicación de conceptos | Revisión del equipo |
 | Claude (Anthropic) | Apoyo en scripts SQL, notebook PySpark y redacción técnica | Ejecución y conciliación de resultados |
-| Genie (Databricks) | Consultas en lenguaje natural sobre las tablas Gold | Comparación con `gold.conciliacion` |
+
 
 ---
 
